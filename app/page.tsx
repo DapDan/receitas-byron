@@ -1,8 +1,8 @@
 
 export default function Home() {
   return (
-    <div>
+    <main className="flex-1">
       <h1>Tela Inicial</h1>
-    </div>
+    </main>
   );
 }
