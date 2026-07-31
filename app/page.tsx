@@ -14,6 +14,17 @@ export default function Home() {
           </Link>
         </div>
       </section>
+
+
+      <section>
+        <div className="container mx-auto">
+          <h2>Receitas em destaque</h2>
+
+          <Link href="/receitas">
+            Ver todas as receitas
+          </Link>
+        </div>
+      </section>
     </main>
   );
 }
