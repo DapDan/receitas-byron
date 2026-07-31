@@ -9,7 +9,7 @@ export default function Home() {
           <h1 className="text-5xl font-bold">Receitas bão demais sô</h1>
           <p className="text-xl"> Um monte de receita gostosa pra você fazer em casa, fácil, rápido e saboroso.</p>
 
-          <Link className="bg-orange-500 text-white font-bold rounded-lg px-3 py-2" href="/receitas">
+          <Link className="bg-orange-500 hover:bg-orange-700 transition-colors text-white font-bold rounded-lg px-3 py-2" href="/receitas">
             Veja Todas as Receitas
           </Link>
         </div>
